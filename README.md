@@ -10,7 +10,7 @@ i also contribute to open source when i see something i can fix.
 
 ### what i've been working on
 
-**[PromptForge](https://promptforge-flame.vercel.app)** — tool that takes your rough idea and spits out a production-ready prompt for any LLM. built it with next.js 15 and a cascade system that rotates through multiple LLM providers so it never goes down. fully open source. [repo](https://github.com/Vt01nft/promptforge)
+**[PromptForge](https://promptforge-flame.vercel.app)** tool that takes your rough idea and spits out a production-ready prompt for any LLM. built it with next.js 15 and a cascade system that rotates through multiple LLM providers so it never goes down. fully open source. [repo](https://github.com/Vt01nft/promptforge)
 
 **Solana Degen Bot** snipes tokens, tracks wallets, sends alerts. built for speed on solana.
 
